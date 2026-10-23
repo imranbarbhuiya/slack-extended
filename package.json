@@ -13,7 +13,7 @@
 	},
 	"dependencies": {
 		"@plasmohq/storage": "^1.15.0",
-		"highlight.js": "^11.11.1",
+		"highlight.js": "^11.12.0",
 		"plasmo": "0.90.5",
 		"react": "19.1.1",
 		"react-dom": "19.1.1"
@@ -23,8 +23,8 @@
 		"@types/node": "24.2.1",
 		"@types/react": "19.1.10",
 		"@types/react-dom": "19.1.7",
-		"eslint": "^9.33.0",
-		"eslint-config-mahir": "^1.0.7",
+		"eslint": "^9.39.5",
+		"eslint-config-mahir": "^1.4.1",
 		"prettier": "3.6.2",
 		"typescript": "5.9.2"
 	},
@@ -34,5 +34,14 @@
 			"https://*.slack.com/*"
 		]
 	},
-	"packageManager": "pnpm@10.14.0"
+	"packageManager": "pnpm@10.14.0",
+	"pnpm": {
+		"overrides": {
+			"browserslist": "^4.28.7",
+			"msgpackr": "^1.12.1",
+			"sharp": "0.35.5",
+			"vue": "^3.5.44",
+			"zod-validation-error": "^4.0.2"
+		}
+	}
 }
